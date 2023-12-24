@@ -49,7 +49,8 @@
 
 Методы **removeAllMarkers** и **clearSearchList**: Очищают маркеры и список результатов поиска
 
-Класс **SearchObject**:
+
+### Класс SearchObject:
 
 Представляет объект места, содержащий точку (GeoPoint) и полные данные о месте (JsonObject).
 
