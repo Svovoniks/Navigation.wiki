@@ -1,7 +1,7 @@
 # Navigation App Documentation
 
 ## Structure
-* [Database](Database)
+* [Structure](Structure)
 
 ## Description
 * [Modules](Modules)
